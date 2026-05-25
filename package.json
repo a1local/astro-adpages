@@ -1,0 +1,55 @@
+{
+  "name": "@a1local/astro-adpages",
+  "version": "0.1.0",
+  "description": "Astro integration helpers for AdPages local SEO and landing-page QA.",
+  "type": "module",
+  "license": "MIT",
+  "author": {
+    "name": "A1 Local",
+    "url": "https://a1local.com.au/"
+  },
+  "homepage": "https://github.com/a1local/astro-adpages#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/a1local/astro-adpages.git"
+  },
+  "bugs": {
+    "url": "https://github.com/a1local/astro-adpages/issues"
+  },
+  "funding": {
+    "type": "custom",
+    "url": "https://a1local.com.au/extensions/"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "sideEffects": false,
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "lint": "tsc --noEmit -p tsconfig.json",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "astro",
+    "astro-integration",
+    "local-seo",
+    "landing-pages",
+    "schema-org"
+  ],
+  "devDependencies": {
+    "typescript": "^5.9.3"
+  }
+}
